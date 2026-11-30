@@ -14,6 +14,7 @@ public class NonstaticEx2 {
 }
 
 class Car {
+    public static final String e = null;
     int num;
     String color;
     private static int x = 1000;
