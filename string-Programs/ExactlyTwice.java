@@ -9,7 +9,7 @@ public class ExactlyTwice {
 
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
-            int count = 0;
+            // int count = 0;
             boolean visit = false;
             for (int k = 0; k < i; k++) {
                 if (s.charAt(k) == c) {
@@ -17,10 +17,11 @@ public class ExactlyTwice {
                     break;
                 }
             }
+            int count = 1;
             if(visit){
                 continue;
             }
-            for (int j = 0; j < s.length(); j++) {
+            for (int j = i+1; j < s.length(); j++) {
                 if (s.charAt(j) == c) {
                     count++;
                 }
