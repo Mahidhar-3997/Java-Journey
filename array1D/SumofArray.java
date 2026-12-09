@@ -14,5 +14,11 @@ public class SumofArray {
 
         }
         System.out.println("Sum is= " + sum);
+        average(sum, arr);
+    }
+
+    public static void average(int sum, int[] a) {
+        int average = sum / a.length;
+        System.out.println("average is= "+average);
     }
 }
