@@ -11,10 +11,11 @@ public class PrintDuplicate {
                     break;
                 }
             }
+            int count = 1;
             if (visited) {
                 continue;
             }
-            int count = 1;
+            
             for (int j = i + 1; j < a.length; j++) {
                 if (a[i] == a[j]) {
                     count++;
