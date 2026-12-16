@@ -14,5 +14,17 @@ public class SumOfDiagonal {
             System.out.println(Arrays.toString(a[i]));
         }
         System.out.println("Sum of diagonals is: " + sum);
+        diagonal(a);
+    }
+
+    public static void diagonal(int[][] a){
+        int sum=0;
+        for(int i=0;i<a.length;i++){
+            sum += a[i][i];
+            if(i!=a.length-1-i){
+                sum+=a[i][a.length-1-i];
+            }
+        }
+        System.out.println("sumof diagonal using single for loop : "+sum);
     }
 }
